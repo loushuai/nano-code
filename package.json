@@ -1,0 +1,25 @@
+{
+  "name": "nano-code",
+  "version": "0.1.0",
+  "description": "Minimal interactive terminal AI agent for software development",
+  "type": "module",
+  "bin": {
+    "nano-code": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "bun run src/index.ts",
+    "start": "bun dist/index.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-bedrock-runtime": "^3.750.0",
+    "chalk": "^5.4.1",
+    "cli-highlight": "^2.1.11",
+    "glob": "^11.0.1",
+    "ora": "^8.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "typescript": "^5.7.0"
+  }
+}
